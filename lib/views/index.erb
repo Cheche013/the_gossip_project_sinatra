@@ -1,0 +1,25 @@
+<!-- Page d'accueil du site -->
+<html>
+  <head>
+    <title>Gossips</title>
+  </head>
+  <body>
+    <h1>Bienvenue sur The Gossip Project</h1>
+
+    <!-- Boucle sur tous les gossips reçus depuis la route / (controller.rb) -->
+    <% gossips.each_with_index do |gossip, index| %>
+      <p>
+        <!-- Affiche l'auteur du gossip -->
+        <strong><%= gossip.author %></strong> : 
+        <!-- Affiche le contenu du gossip -->
+        <%= gossip.content %><br/>
+
+        <!-- Lien vers la page individuelle du gossip -->
+        <a href="/gossips/<%= index + 1 %>">Voir ce potin</a>
+      </p>
+    <% end %>
+
+    <!-- Lien vers le formulaire pour créer un nouveau potin -->
+    <a href="/gossips/new/">Créer un nouveau potin</a>
+  </body>
+</html>

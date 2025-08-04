@@ -1,0 +1,21 @@
+<!-- Page individuelle pour afficher un seul potin -->
+<html>
+  <head>
+    <title>Potin <%= id %></title>
+  </head>
+  <body>
+    <h1>PAGE POTIN 📰</h1>
+
+    <!-- Affiche le numéro du potin depuis la variable id passée dans locals -->
+    <p><strong>Voici le potin n°<%= id %></strong></p>
+
+    <!-- Affiche l’auteur du potin -->
+    <p><strong>Auteur :</strong> <%= gossip.author %></p>
+
+    <!-- Affiche le contenu du potin -->
+    <p><strong>Contenu :</strong> <%= gossip.content %></p>
+
+    <!-- Lien retour vers la liste des potins -->
+    <p><a href="/">← Revenir à l'accueil</a></p>
+  </body>
+</html>

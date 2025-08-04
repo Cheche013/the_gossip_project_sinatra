@@ -1,0 +1,30 @@
+<!-- Page pour créer un nouveau potin -->
+<html>
+  <head>
+    <title>Créer un potin</title>
+  </head>
+  <body>
+    <h1>Créer un nouveau potin</h1>
+
+    <!-- Message d’instruction -->
+    <p>Remplis ce formulaire pour balancer ton gossip 💬</p>
+
+    <!-- Formulaire HTML qui envoie les infos en POST à /gossips/new/ -->
+    <form action='/gossips/new/' method='POST'>
+
+      <!-- Champ texte pour saisir l’auteur -->
+      Nom de l'auteur :  
+      <input type='text' name='gossip_author'/><br/>
+
+      <!-- Champ texte pour saisir le contenu du potin -->
+      Contenu du potin :
+      <input type='text' name='gossip_content'/><br/>
+
+      <!-- Bouton pour soumettre le formulaire -->
+      <input type='submit' value='Envoyer le potin 💌'/>
+    </form>
+
+    <!-- Lien pour revenir à la page d'accueil -->
+    <p><a href="/">Retour à l'accueil</a></p>
+  </body>
+</html>
